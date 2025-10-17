@@ -1,0 +1,270 @@
+{
+  "boards": [
+    {
+      "name": "Semester Tasks",
+      "isActive": false,
+      "columns": [
+        {
+          "name": "Todo",
+          "tasks": [
+            {
+              "title": "Complete Unit 3 of DSP",
+              "description": "",
+              "status": "Todo",
+              "subtasks": [
+                { "title": "Read textbook section", "isCompleted": true },
+                { "title": "Watch NPTEL video", "isCompleted": false },
+                { "title": "Take notes", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Watch DBMS lecture",
+              "description": "",
+              "status": "Todo",
+              "subtasks": [
+                { "title": "Open lecture recording", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Read Communication Systems notes",
+              "description": "",
+              "status": "Todo",
+              "subtasks": [
+                { "title": "Read handwritten notes", "isCompleted": false },
+                { "title": "Summarize key points", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Write short notes for CN",
+              "description": "Create quick revision notes from class material.",
+              "status": "Todo",
+              "subtasks": [
+                { "title": "List important topics", "isCompleted": false },
+                { "title": "Write summary notes", "isCompleted": false }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Doing",
+          "tasks": [
+            {
+              "title": "Code DSA assignment",
+              "description": "",
+              "status": "Doing",
+              "subtasks": [
+                { "title": "Implement logic", "isCompleted": true },
+                { "title": "Test edge cases", "isCompleted": true },
+                { "title": "Submit on portal", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Prepare microprocessors presentation",
+              "description": "",
+              "status": "Doing",
+              "subtasks": [
+                { "title": "Create slides", "isCompleted": true },
+                { "title": "Practice delivery", "isCompleted": true },
+                { "title": "Finalize content", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Update DC lab file",
+              "description": "",
+              "status": "Doing",
+              "subtasks": [
+                { "title": "Complete Experiment 5", "isCompleted": true },
+                { "title": "Write inference", "isCompleted": false },
+                { "title": "Paste graphs", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Group study on Theory of Computation",
+              "description": "",
+              "status": "Doing",
+              "subtasks": [
+                { "title": "Review regular languages", "isCompleted": true },
+                { "title": "Discuss problems", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Complete DBMS ER diagram task",
+              "description": "",
+              "status": "Doing",
+              "subtasks": [
+                { "title": "Design entities", "isCompleted": true },
+                { "title": "Draw relationships", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Read digital signal sampling techniques",
+              "description": "",
+              "status": "Doing",
+              "subtasks": [
+                { "title": "Read from textbook", "isCompleted": true },
+                { "title": "Make notes", "isCompleted": false },
+                { "title": "Revise formulas", "isCompleted": false }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Done",
+          "tasks": [
+            {
+              "title": "Attend CN class",
+              "description": "",
+              "status": "Done",
+              "subtasks": [
+                { "title": "Mark attendance", "isCompleted": true }
+              ]
+            },
+            {
+              "title": "Submit DC assignment",
+              "description": "",
+              "status": "Done",
+              "subtasks": [
+                { "title": "Upload file on LMS", "isCompleted": true }
+              ]
+            },
+            {
+              "title": "Install Python and Jupyter",
+              "description": "",
+              "status": "Done",
+              "subtasks": [
+                { "title": "Install Python", "isCompleted": true },
+                { "title": "Install Jupyter", "isCompleted": true },
+                { "title": "Run test notebook", "isCompleted": true }
+              ]
+            },
+            {
+              "title": "Submit DBMS mini quiz",
+              "description": "",
+              "status": "Done",
+              "subtasks": [
+                { "title": "Revise chapter", "isCompleted": true },
+                { "title": "Submit quiz online", "isCompleted": true }
+              ]
+            },
+            {
+              "title": "Attend DSP lecture",
+              "description": "",
+              "status": "Done",
+              "subtasks": [
+                { "title": "Take class notes", "isCompleted": true }
+              ]
+            },
+            {
+              "title": "Watch OS scheduling video",
+              "description": "",
+              "status": "Done",
+              "subtasks": [
+                { "title": "Watch round robin scheduling", "isCompleted": true },
+                { "title": "Watch priority scheduling", "isCompleted": true }
+              ]
+            },
+            {
+              "title": "Complete lab experiment on number systems",
+              "description": "",
+              "status": "Done",
+              "subtasks": [
+                { "title": "Convert binary to decimal", "isCompleted": true },
+                { "title": "Complete experiment table", "isCompleted": true }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Project & Lab Work",
+      "isActive": false,
+      "columns": [
+        {
+          "name": "Todo",
+          "tasks": [
+            {
+              "title": "Plan final year project scope",
+              "description": "",
+              "status": "Todo",
+              "subtasks": [
+                { "title": "Identify problem statement", "isCompleted": false },
+                { "title": "Draft objective", "isCompleted": false },
+                { "title": "Finalize tools to use", "isCompleted": false },
+                { "title": "Get mentor approval", "isCompleted": false },
+                { "title": "Prepare schedule", "isCompleted": false },
+                { "title": "Create GitHub repo", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Document DC lab experiment 6",
+              "description": "",
+              "status": "",
+              "subtasks": [
+                { "title": "Write aim and apparatus", "isCompleted": false },
+                { "title": "Paste circuit diagram", "isCompleted": false },
+                { "title": "Write observations", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Write blog for Internship tasks",
+              "description": "",
+              "status": "",
+              "subtasks": [
+                { "title": "Write draft", "isCompleted": false },
+                { "title": "Proofread", "isCompleted": false },
+                { "title": "Publish blog", "isCompleted": false }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Doing",
+          "tasks": []
+        },
+        {
+          "name": "Done",
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "name": "Roadmap",
+      "isActive": false,
+      "columns": [
+        {
+          "name": "Now",
+          "tasks": [
+            {
+              "title": "Prepare for mid-sem exams",
+              "description": "",
+              "status": "",
+              "subtasks": [
+                { "title": "Revise important units", "isCompleted": false },
+                { "title": "Solve previous year papers", "isCompleted": false }
+              ]
+            },
+            {
+              "title": "Update resume and LinkedIn",
+              "description": "",
+              "status": "",
+              "subtasks": [
+                { "title": "Add recent projects", "isCompleted": false },
+                { "title": "Proofread summary", "isCompleted": false },
+                { "title": "Update skills", "isCompleted": false }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Next",
+          "tasks": []
+        },
+        {
+          "name": "Later",
+          "tasks": []
+        }
+      ]
+    }
+  ]
+}
